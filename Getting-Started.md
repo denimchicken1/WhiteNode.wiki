@@ -1,0 +1,1 @@
+What you will need to get started running a Whitenode
