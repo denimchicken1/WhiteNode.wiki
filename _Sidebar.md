@@ -1,5 +1,5 @@
 1. [History](https://github.com/denimchicken1/WhiteNode/wiki)<br/>
-    1.1 [Creation]<br/>
+    1.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Creation-Page)<br/>
     1.2 
 
 ### Installation Guide
