@@ -1,5 +1,5 @@
 * [Home](https://github.com/denimchicken1/WhiteNode/wiki)
-### Whitenode Installation Guide
+### Installation Guide
 
 * [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started)
 
