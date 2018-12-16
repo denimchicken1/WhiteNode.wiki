@@ -1,1 +1,1 @@
-* [Whitenode Home] 
+* [Whitenode Home](https://github.com/denimchicken1/WhiteNode/wiki/Whitenode-Wiki)
