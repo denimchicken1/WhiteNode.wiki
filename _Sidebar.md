@@ -1,14 +1,13 @@
 1. [History](https://github.com/denimchicken1/WhiteNode/wiki)<br/>
    
 
-### Installation Guide
+
 
 * [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started)
 
 
-### Reference
 
 * [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/Downloads)
 
-### See Also
+5. See Also
 * Raspberry Pi Links
