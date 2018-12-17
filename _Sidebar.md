@@ -3,9 +3,11 @@
 2. History <br/>
   2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Creation-Page) <br/>
 
-3. Install Whitenode <br/>
-  3.1 [What You Need](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
-  3.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
+3. Design <br/>
+
+4. Install Whitenode <br/>
+  4.1 [What You Need](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
+  4.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
 
 5. References <br/>
   5.1 [Raspberry Pi](https://github.com/denimchicken1/WhiteNode/wiki/5.1-Raspberry-Pi) <br/>
