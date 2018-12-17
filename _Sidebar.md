@@ -5,7 +5,8 @@
 
 3. Install Whitenode <br/>
   3.1 [What You Need](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
-  3.2 [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/Downloads)
+  3.2 [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/Downloads) <br/>
+  3.3 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
 
 5. See Also
 * Raspberry Pi Links
