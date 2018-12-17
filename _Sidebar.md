@@ -1,4 +1,7 @@
-1. [History](https://github.com/denimchicken1/WhiteNode/wiki)<br/>
+1. [Whitenode Home](https://github.com/denimchicken1/WhiteNode/wiki)
+
+2. History<br/>
+   2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Creation-Page)
    
 
 
