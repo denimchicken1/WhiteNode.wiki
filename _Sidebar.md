@@ -10,4 +10,4 @@
 
 5. References <br/>
   5.1 [Raspberry Pi](https://github.com/denimchicken1/WhiteNode/wiki/5.1-Raspberry-Pi) <br/>
-  5.2 
+  5.2 [Whitecoin](https://github.com/denimchicken1/WhiteNode/wiki/5.2-Whitecoin)
