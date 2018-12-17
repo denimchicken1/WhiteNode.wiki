@@ -6,7 +6,7 @@
 3. Design <br/>
 
 4. Install Whitenode <br/>
-  4.1 [What You Need](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
+  4.1 [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
   4.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
 
 5. References <br/>
