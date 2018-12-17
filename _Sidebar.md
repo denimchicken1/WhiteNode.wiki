@@ -9,4 +9,5 @@
   3.3 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
 
 5. References <br/>
-  5.1 
+  5.1 [Raspberry Pi](https://github.com/denimchicken1/WhiteNode/wiki/5.1-Raspberry-Pi) <br/>
+  5.2 
