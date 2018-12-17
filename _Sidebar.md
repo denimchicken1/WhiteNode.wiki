@@ -4,6 +4,7 @@
   2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Creation-Page) <br/>
 
 3. Design <br/>
+ 3.1 [Features](https://github.com/denimchicken1/WhiteNode/wiki/3.1-Features)
 
 4. Install Whitenode <br/>
   4.1 [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
