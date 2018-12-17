@@ -8,5 +8,5 @@
   3.2 [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/Downloads) <br/>
   3.3 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
 
-5. See Also <br/>
+5. References <br/>
   5.1 
