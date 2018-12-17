@@ -5,9 +5,9 @@
 
 3. Install Whitenode <br/>
   3.1 [What You Need](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
-  3.2 [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/Downloads) <br/>
-  3.3 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
+  3.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
 
 5. References <br/>
   5.1 [Raspberry Pi](https://github.com/denimchicken1/WhiteNode/wiki/5.1-Raspberry-Pi) <br/>
-  5.2 [Whitecoin](https://github.com/denimchicken1/WhiteNode/wiki/5.2-Whitecoin)
+  5.2 [Whitecoin](https://github.com/denimchicken1/WhiteNode/wiki/5.2-Whitecoin) <br/>
+  5.3 [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/5.3-Downloads)
