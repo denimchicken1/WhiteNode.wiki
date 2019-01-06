@@ -10,11 +10,11 @@
 
 4. Install Whitenode <br/>
   4.1 [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
-  4.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide)
+  4.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide) <br/>
+  4.3 [Financial Analysis](https://github.com/denimchicken1/WhiteNode/wiki/4.3-Financial-Analysis)
 
 5. References <br/>
   5.1 [Raspberry Pi](https://github.com/denimchicken1/WhiteNode/wiki/5.1-Raspberry-Pi) <br/>
   5.2 [Etcher](https://github.com/denimchicken1/WhiteNode/wiki/5.2-Etcher) <br/>
   5.3 [Whitecoin](https://github.com/denimchicken1/WhiteNode/wiki/5.3-Whitecoin) <br/>
   5.4 [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/5.3-Downloads) <br/>
-  5.5 [Financial Analysis](https://github.com/denimchicken1/WhiteNode/wiki/5.5-Financial-Analysis)
