@@ -2,7 +2,7 @@
   1.1 [Overview](https://github.com/denimchicken1/WhiteNode/wiki)
 
 2. History <br/>
-  2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Creation-Page) <br/>
+  2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Creation) <br/>
 
 3. Design <br/>
  3.1 [Features](https://github.com/denimchicken1/WhiteNode/wiki/3.1-Features) <br/>
