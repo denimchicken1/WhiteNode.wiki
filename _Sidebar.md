@@ -6,7 +6,8 @@
 
 3. Design <br/>
  3.1 [Features](https://github.com/denimchicken1/WhiteNode/wiki/3.1-Features) <br/>
- 3.2 [Staking](https://github.com/denimchicken1/WhiteNode/wiki/3.2-Staking)
+ 3.2 [Staking](https://github.com/denimchicken1/WhiteNode/wiki/3.2-Staking) <br/>
+ 3.3 [GUI] (https://github.com/denimchicken1/WhiteNode/wiki/3.3-GUI)
 
 4. Install Whitenode <br/>
   4.1 [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/4.1-Getting-Started) <br/>
