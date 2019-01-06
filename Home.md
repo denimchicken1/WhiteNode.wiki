@@ -1,1 +1,1 @@
-Welcome to the WhiteNode wiki!
+![Whitecoin Logo](https://github.com/denimchicken1/WhiteNode/blob/master/Whitecoin%20Logo.png)
