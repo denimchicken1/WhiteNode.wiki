@@ -1,1 +1,1 @@
-![Raspberry Pi 3b](https://github.com/denimchicken1/WhiteNode/blob/master/Raspberry%20Pi.png)
+![Getting Started](https://github.com/denimchicken1/WhiteNode/blob/master/Getting%20Started%20Wiki%20Page.png)
