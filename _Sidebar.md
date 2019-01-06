@@ -9,7 +9,7 @@
  3.2 [Staking](https://github.com/denimchicken1/WhiteNode/wiki/3.2-Staking)
 
 4. Install Whitenode <br/>
-  4.1 [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/Getting-Started) <br/>
+  4.1 [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/4.1-Getting-Started) <br/>
   4.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/Installation-Guide) <br/>
   4.3 [Financial Analysis](https://github.com/denimchicken1/WhiteNode/wiki/4.3-Financial-Analysis)
 
