@@ -19,5 +19,5 @@
   5.2 [Etcher](https://github.com/denimchicken1/WhiteNode/wiki/5.2-Etcher) <br/>
   5.3 [Whitecoin](https://github.com/denimchicken1/WhiteNode/wiki/5.3-Whitecoin) <br/>
   5.4 [Downloads](https://github.com/denimchicken1/WhiteNode/wiki/5.4-Downloads) <br/>
-  5.5 [Stakebox](https://github.com/denimchicken1/WhiteNode/wiki/5.5-Stakebox) </br>
+  5.5 [Stakebox](https://github.com/denimchicken1/WhiteNode/wiki/5.5-Stakebox) <br/>
   5.6 [Buy a Pi](https://github.com/denimchicken1/WhiteNode/wiki/5.6-Purchasing)
