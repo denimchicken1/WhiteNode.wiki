@@ -13,8 +13,8 @@
   4.1 [Getting Started](https://github.com/denimchicken1/WhiteNode/wiki/4.1-Getting-Started) <br/>
   4.2 [Installation Guide](https://github.com/denimchicken1/WhiteNode/wiki/4.2-Installation-Guide) <br/>
 
-5. Financial Analysis
-  5.1 [Financial Analysis](https://github.com/denimchicken1/WhiteNode/wiki/4.3-Financial-Analysis)
+5. Financial Analysis <br/>
+  5.1 [Financial Analysis](https://github.com/denimchicken1/WhiteNode/wiki/5.1-Financial-Analysis)
 
 6. References <br/>
   6.1 [Raspberry Pi](https://github.com/denimchicken1/WhiteNode/wiki/6.1-Raspberry-Pi) <br/>
