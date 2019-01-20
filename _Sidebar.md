@@ -1,9 +1,9 @@
 1. Whitenode <br/>
   1.1 [Overview](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Overview) <br/>
-  1.2 [Help Develop](https://github.com/denimchicken1/WhiteNode/wiki/1.2-Help-Program)
+  1.2 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/1.2-Creation) <br/>
 
 2. Developer Hub <br/>
-  2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Creation) <br/>
+  2.1 [Help Develop](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Help-Program) <br/>
 
 3. Design <br/>
  3.1 [Features](https://github.com/denimchicken1/WhiteNode/wiki/3.1-Features) <br/>
