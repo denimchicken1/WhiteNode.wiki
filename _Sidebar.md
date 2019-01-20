@@ -1,6 +1,6 @@
 1. Whitenode <br/>
   1.1 [Overview](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Overview) <br/>
-  1.2 [Help Program](https://github.com/denimchicken1/WhiteNode/wiki/1.2-Help-Program)
+  1.2 [Help Develop](https://github.com/denimchicken1/WhiteNode/wiki/1.2-Help-Program)
 
 2. History <br/>
   2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Creation) <br/>
