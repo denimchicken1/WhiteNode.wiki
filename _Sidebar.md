@@ -1,5 +1,5 @@
 1. Whitenode <br/>
-  1.1 [Overview](https://github.com/denimchicken1/WhiteNode/wiki)
+  1.1 [Overview](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Overview)
 
 2. History <br/>
   2.1 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Creation) <br/>
