@@ -4,7 +4,7 @@
 
 <br/>
 
-# Welcome to the WhiteNode Wiki!
+# Welcome to the Whitenode Wiki!
 
 ***
 
