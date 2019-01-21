@@ -5,7 +5,7 @@
   1.4 [FAQ](https://github.com/denimchicken1/WhiteNode/wiki/1.4-FAQ)
 
 2. Developers Hub <br/>
-  2.1 [Help Develop](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Help-Program) <br/>
+  2.1 [Help Develop](https://github.com/denimchicken1/WhiteNode/wiki/2.1-Help-Develop) <br/>
 
 3. Design <br/>
  3.1 [Features](https://github.com/denimchicken1/WhiteNode/wiki/3.1-Features) <br/>
