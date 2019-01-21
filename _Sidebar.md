@@ -1,4 +1,4 @@
-1. **Whitenode** <br/>
+1. Whitenode <br/>
   1.1 [Overview](https://github.com/denimchicken1/WhiteNode/wiki/1.1-Overview) <br/>
   1.2 [Creation](https://github.com/denimchicken1/WhiteNode/wiki/1.2-Creation) <br/>
   1.3 [Roadmap](https://github.com/denimchicken1/WhiteNode/wiki/1.3-Roadmap) <br/>
