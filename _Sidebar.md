@@ -1,7 +1,5 @@
 1. Whitenode <br/>
 
-https://github.com/denimchicken1/WhiteNode/wiki
-
   1.1 [Home](https://github.com/denimchicken1/WhiteNode/wiki) <br/>
   1.2 [Overview](https://github.com/denimchicken1/WhiteNode/wiki/1.2-Overview) <br/>
   1.3 [Roadmap](https://github.com/denimchicken1/WhiteNode/wiki/1.3-Roadmap) <br/>
