@@ -12,7 +12,7 @@
 
 The Whitenode Wiki aims to be a one stop repository for all things Whitenode.  The goal of the Wiki is to highlight the background & benefits that Whitenode offers, and inform how to program & build upon the current Whitenode codebase.
 
-If you would like to start participating in developing the Whitenode's future, please join us on our discord channel **[here](https://discord.gg/PZjG5Nr)** and send a direct message to any team member available.
+If you would like to start participating in developing Whitenode's future, please join us on our discord channel **[here](https://discord.gg/PZjG5Nr)** and send a direct message to any team member available for more information on how to get started.
 
 <br/>
 
