@@ -16,10 +16,3 @@ If you would like to start participating in developing Whitenode's future, pleas
 
 <br/>
 
-# What is Whitenode?
-
-***
-
-**Whitenode** is an operating system that is run on Raspberry Pi hardware and is designed to offer Whitecoin holders a wallet to stake Whitecoin that is secure & energy efficient.  It is one of the focal points on the Whitecoin roadmap, and will be an area of focus for developing and building utility for the Whitecoin community going forward.
-
-Whitenode was a community driven project that was developed by the Whitecoin team in 2017.  It differs from the current Whitecoin desktop wallet in that it operates solely on the Raspberry Pi hardware and can mine Whitecoin at a fraction of the cost.  The Whitecoin team wants to bring more functionality to Whitenode which can be viewed on our **[roadmap](https://github.com/denimchicken1/WhiteNode/wiki/1.3-Roadmap)** page.
